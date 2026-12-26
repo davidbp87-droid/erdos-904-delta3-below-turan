@@ -1,0 +1,28 @@
+Delta3(6,10) status=0 T=10.0 dual=10.0 time=0.4s
+Delta3(6,11) status=0 T=12.0 dual=12.0 time=0.4s
+Delta3(7,13) status=0 T=12.0 dual=12.0 time=1.0s
+Delta3(7,14) status=0 T=12.0 dual=12.0 time=1.0s
+Delta3(7,15) status=0 T=13.000000000000007 dual=13.000000000000007 time=0.7s
+Delta3(8,17) status=0 T=13.0 dual=13.0 time=9.4s
+Delta3(8,18) status=0 T=14.000000000000007 dual=14.000000000000007 time=8.0s
+Delta3(8,19) status=0 T=15.0 dual=15.0 time=2.8s
+Delta3(8,20) status=0 T=15.0 dual=15.0 time=1.4s
+Delta3(9,21) status=0 T=14.0 dual=14.0 time=24.0s
+Delta3(9,22) status=0 T=14.999999999999952 dual=14.999999999999952 time=85.5s
+Delta3(9,23) status=0 T=16.0 dual=16.0 time=21.7s
+Delta3(9,24) status=0 T=16.0 dual=16.0 time=15.1s
+Delta3(9,25) status=0 T=17.00000000000025 dual=17.00000000000025 time=4.6s
+Delta3(9,26) status=0 T=17.999999999999986 dual=17.999999999999986 time=64.9s
+Delta3(10,26) status=0 T=15.999999999999451 dual=15.999999999999451 time=102.1s
+Delta3(10,27) status=0 T=16.0 dual=16.0 time=201.2s
+Delta3(10,28) status=0 T=17.0 dual=17.0 time=101.2s
+Delta3(10,29) status=0 T=18.0 dual=18.0 time=44.0s
+Delta3(10,30) status=0 T=18.0 dual=18.0 time=149.8s
+Delta3(10,31) status=0 T=19.0 dual=19.0 time=16.2s
+Delta3(10,32) status=0 T=20.0 dual=20.0 time=53.4s
+6 [(10, 10), (11, 12)]
+7 [(13, 12), (14, 12), (15, 13)]
+8 [(17, 13), (18, 14), (19, 15), (20, 15)]
+9 [(21, 14), (22, 15), (23, 16), (24, 16), (25, 17), (26, 18)]
+10 [(26, 16), (27, 16), (28, 17), (29, 18), (30, 18), (31, 19), (32, 20)]
+SOLVE DONE

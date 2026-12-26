@@ -1,0 +1,18 @@
+Erdos problem #904 -- finite partial result (exact small table)
+
+Claim: exact Delta_3(n,m) (Bollobas-Nikiforov notation: minimum over n-vertex m-edge graphs of the maximum triangle degree-sum) for all t_2(n) < m < t_3(n), 6 <= n <= 10: n=6: 10,12; n=7: 12,12,13; n=8: 13,14,15,15; n=9: 14,15,16,16,17,18; n=10: 16,16,17,18,18,19,20, with extremal graphs in witnesses.txt. Problem #904 itself was proved by Bollobas-Nikiforov (2005), who noted Delta_r(n,m) below the Turan threshold is essentially unknown even for r=3; this table is exact small values in that regime. Optimality is HiGHS-trusted (dual bound = incumbent for every entry); witnesses are checked literally, n=6 by brute force, n=7,8 by an independent second MILP encoding. The m=t_2(n)+1 column is the h(n) of adjacent problem #1033, declared in README.md.
+
+This is a finite computation only. It does not solve problem #904,
+does not improve any asymptotic bound, and is not prize-eligible.
+Prior work, method, solver-trusted steps (if any), independent
+second implementation, negative controls and novelty searches dated
+2026-12-26 are declared in README.md and ADVERSARIAL.md. A negative
+novelty search is not a priority proof.
+
+Signed: David Balsa <davidbp87@gmail.com>
+Publication consent: yes.
+AI disclosure: produced with AI assistance (Muse Spark 1.3).
+David authorised the work but did not personally check the mathematics.
+No human peer review.
+Status as of 2026-12-26: local package only, not published, not emailed.
+
